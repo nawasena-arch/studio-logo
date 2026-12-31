@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studio-logo"
+version = "0.1.0"
+description = "Alur perancangan logo dan pembuat paket logo dari SVG master"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT AND OFL-1.1"
+license-files = ["LICENSE", "studiologo/font/OFL.txt"]
+dependencies = ["fonttools>=4.50", "uharfbuzz>=0.39", "pillow>=10", "playwright>=1.45"]
+
+[project.optional-dependencies]
+uji = ["pytest>=8", "pypdf>=4"]
+
+[project.scripts]
+studiologo = "studiologo.__main__:main"
+
+[tool.setuptools]
+packages = ["studiologo"]
+
+[tool.setuptools.package-data]
+studiologo = ["font/*", "templat/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,26 @@
+{
+  "nama": "Lirih Seduh Rumah Teh",
+  "baris": [
+    {"teks": "Lirih Seduh", "peran": "nama", "font": "sangat-tebal", "spasi": 0.01},
+    {"teks": "RUMAH TEH", "peran": "keterangan", "font": "tebal", "tinggi": 0.5, "spasi": 0.12}
+  ],
+  "warna": {
+    "teh": {"hex": "#46291A", "nama": "Teh pekat", "untuk": "Cangkir dan nama; latar gelap"},
+    "daun": {"hex": "#4B7A2B", "nama": "Daun", "untuk": "Daun dan RUMAH TEH di latar terang"},
+    "pucuk": {"hex": "#A9CF6B", "nama": "Pucuk", "untuk": "Daun dan RUMAH TEH di latar gelap"},
+    "putih": {"hex": "#FFFFFF", "nama": "Putih", "untuk": "Latar terang; cangkir dan nama di latar gelap"}
+  },
+  "varian": {
+    "terang": {"latar": "putih", "utama": "teh", "aksen": "daun", "nama": "teh", "keterangan": "daun"},
+    "gelap": {"latar": "teh", "utama": "putih", "aksen": "pucuk", "nama": "putih", "keterangan": "pucuk"}
+  },
+  "ikon": {"latar": "gelap"},
+  "panduan": {
+    "kalimat": "Sehelai daun, separuh tercelup di cangkir.",
+    "alasan": [
+      {"judul": "Cangkir", "isi": "Bidang usaha langsung dikenali. Bentuknya lebar dan rendah supaya terasa tenang."},
+      {"judul": "Daun separuh tercelup", "isi": "Separuh atas berwarna; separuh bawah hanya ruang kosong di badan cangkir. Mata menyambungkan keduanya."},
+      {"judul": "Garis permukaan", "isi": "Celah di antara daun dan cangkir menjadi permukaan air."}
+    ]
+  }
+}

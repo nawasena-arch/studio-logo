@@ -1,0 +1,23 @@
+{
+  "nama": "Nama Perusahaan",
+  "baris": [
+    {"teks": "NAMA", "peran": "nama", "font": "sangat-tebal", "spasi": 0.02},
+    {"teks": "PERUSAHAAN", "peran": "keterangan", "font": "tebal", "tinggi": 0.5, "spasi": 0.05}
+  ],
+  "warna": {
+    "tua": {"hex": "#222222", "nama": "Hitam arang", "untuk": "Simbol dan nama"},
+    "aksen": {"hex": "#B4541A", "nama": "Bata", "untuk": "Aksen di latar terang"},
+    "aksen-muda": {"hex": "#F0A46C", "nama": "Bata muda", "untuk": "Aksen di latar gelap"},
+    "putih": {"hex": "#FFFFFF", "nama": "Putih", "untuk": "Latar; nama di latar gelap"}
+  },
+  "varian": {
+    "terang": {"latar": "putih", "utama": "tua", "aksen": "aksen", "nama": "tua", "keterangan": "tua"},
+    "gelap": {"latar": "tua", "utama": "putih", "aksen": "aksen-muda", "nama": "putih", "keterangan": "putih"}
+  },
+  "di_atas": {},
+  "ikon": {"latar": "gelap"},
+  "panduan": {
+    "kalimat": "Satu kalimat yang menjelaskan ide logo.",
+    "alasan": []
+  }
+}
