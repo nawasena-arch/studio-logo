@@ -1,0 +1,27 @@
+{
+  "nama": "Lirih Seduh Rumah Teh",
+  "baris": [
+    {"teks": "Lirih Seduh", "peran": "nama", "font": "04-konsep/K1/font/AlegreyaSans-ExtraBold.ttf", "spasi": 0},
+    {"teks": "RUMAH TEH", "peran": "keterangan", "font": "04-konsep/K1/font/AlegreyaSans-ExtraBold.ttf", "tinggi": 0.73, "spasi": "rata"}
+  ],
+  "jarak_baris": 0.44,
+  "warna": {
+    "poci": {"hex": "#1E3D36", "nama": "Hijau malam", "untuk": "Poci dan nama; latar gelap"},
+    "daun": {"hex": "#567E1D", "nama": "Daun", "untuk": "Daun dan RUMAH TEH di latar terang"},
+    "pucuk": {"hex": "#B4D66E", "nama": "Pucuk", "untuk": "Daun dan RUMAH TEH di latar gelap"},
+    "putih": {"hex": "#FFFFFF", "nama": "Putih", "untuk": "Latar terang; poci dan nama di latar gelap"}
+  },
+  "varian": {
+    "terang": {"latar": "putih", "utama": "poci", "aksen": "daun", "nama": "poci", "keterangan": "daun"},
+    "gelap": {"latar": "poci", "utama": "putih", "aksen": "pucuk", "nama": "putih", "keterangan": "pucuk"}
+  },
+  "ikon": {"latar": "gelap"},
+  "panduan": {
+    "kalimat": "Sehelai daun, separuh terseduh di dalam poci.",
+    "alasan": [
+      {"judul": "Poci", "isi": "Cerat dan gagang membuat bidang usaha dikenali dari siluetnya. Badannya bulat dan rendah supaya terasa tenang."},
+      {"judul": "Tutupnya sehelai daun", "isi": "Separuh atas daun menempati tempat tutup poci. Separuh bawahnya ruang kosong di badan poci."},
+      {"judul": "Permukaan air", "isi": "Tepi dan tulang daun bersambung melewati celah mendatar, sehingga terbaca sebagai satu daun yang terseduh."}
+    ]
+  }
+}

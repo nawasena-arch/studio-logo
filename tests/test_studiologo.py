@@ -114,12 +114,12 @@ def test_sidik_membatalkan_kritik(klien):
     assert logo.lolos() is None
     f.write_text(f"# Kritik\n\nPUTUSAN: LOLOS\nSIDIK: {s}\n", "utf-8")
     assert logo.lolos() == f
-    ubah_json(klien, lambda d: d["warna"]["daun"].update(hex="#112233"))
+    ubah_json(klien, lambda d: d["warna"]["tanah"].update(hex="#112233"))
     assert Logo(klien).lolos() is None
 
 
 def test_konsep_dan_master_bersidik_sama():
-    assert Logo(CONTOH, "K1").sidik() == Logo(CONTOH).sidik()
+    assert Logo(CONTOH, "K2").sidik() == Logo(CONTOH).sidik()
 
 
 def test_tidak_menimpa_tanpa_izin(klien, monkeypatch):

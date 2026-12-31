@@ -11,7 +11,7 @@ Dengan [Claude Code](https://claude.com/claude-code), tahap perancangan bisa dib
 
 ![Lembar uji logo contoh](contoh/Lirih%20Seduh/05-kritik/final/uji/lembar-uji.png)
 
-*Lirih Seduh adalah usaha rekaan untuk contoh.* Hasil lengkapnya ada di [`contoh/Lirih Seduh`](contoh/Lirih%20Seduh), termasuk [panduan logonya](contoh/Lirih%20Seduh/07-paket/Panduan-Logo.pdf). Logonya sengaja ditampilkan bersama [kritik yang menggagalkannya](contoh/Lirih%20Seduh/05-kritik/final/K1.md).
+*Lirih Seduh adalah usaha rekaan untuk contoh.* Hasil lengkapnya ada di [`contoh/Lirih Seduh`](contoh/Lirih%20Seduh), termasuk [panduan logonya](contoh/Lirih%20Seduh/07-paket/Panduan-Logo.pdf). Logo itu dipilih klien tetapi belum lolos kritik, dan sengaja ditampilkan bersama [kritik yang menggagalkannya](contoh/Lirih%20Seduh/05-kritik/r12/K2.md).
 
 ## Pemasangan
 

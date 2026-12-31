@@ -1,26 +1,77 @@
 {
   "nama": "Lirih Seduh Rumah Teh",
   "baris": [
-    {"teks": "Lirih Seduh", "peran": "nama", "font": "sangat-tebal", "spasi": 0.01},
-    {"teks": "RUMAH TEH", "peran": "keterangan", "font": "tebal", "tinggi": 0.5, "spasi": 0.12}
+    {
+      "teks": "Lirih Seduh",
+      "peran": "nama",
+      "font": "04-konsep/K2/font/AlegreyaSans-ExtraBold.ttf",
+      "spasi": 0
+    },
+    {
+      "teks": "RUMAH TEH",
+      "peran": "keterangan",
+      "font": "04-konsep/K2/font/AlegreyaSans-ExtraBold.ttf",
+      "tinggi": 0.73,
+      "spasi": "rata"
+    }
   ],
+  "jarak_baris": 0.44,
   "warna": {
-    "teh": {"hex": "#46291A", "nama": "Teh pekat", "untuk": "Cangkir dan nama; latar gelap"},
-    "daun": {"hex": "#4B7A2B", "nama": "Daun", "untuk": "Daun dan RUMAH TEH di latar terang"},
-    "pucuk": {"hex": "#A9CF6B", "nama": "Pucuk", "untuk": "Daun dan RUMAH TEH di latar gelap"},
-    "putih": {"hex": "#FFFFFF", "nama": "Putih", "untuk": "Latar terang; cangkir dan nama di latar gelap"}
+    "malam": {
+      "hex": "#1E3D36",
+      "nama": "Hijau malam",
+      "untuk": "Cangkir dan nama; latar gelap"
+    },
+    "tanah": {
+      "hex": "#A4532B",
+      "nama": "Tanah liat",
+      "untuk": "Bangau dan RUMAH TEH di latar terang"
+    },
+    "seduhan": {
+      "hex": "#E6AE82",
+      "nama": "Seduhan muda",
+      "untuk": "Bangau dan RUMAH TEH di latar gelap"
+    },
+    "putih": {
+      "hex": "#FFFFFF",
+      "nama": "Putih",
+      "untuk": "Latar terang; cangkir dan nama di latar gelap"
+    }
   },
   "varian": {
-    "terang": {"latar": "putih", "utama": "teh", "aksen": "daun", "nama": "teh", "keterangan": "daun"},
-    "gelap": {"latar": "teh", "utama": "putih", "aksen": "pucuk", "nama": "putih", "keterangan": "pucuk"}
+    "terang": {
+      "latar": "putih",
+      "utama": "malam",
+      "aksen": "tanah",
+      "nama": "malam",
+      "keterangan": "tanah"
+    },
+    "gelap": {
+      "latar": "malam",
+      "utama": "putih",
+      "aksen": "seduhan",
+      "nama": "putih",
+      "keterangan": "seduhan"
+    }
   },
-  "ikon": {"latar": "gelap"},
+  "ikon": {
+    "latar": "gelap"
+  },
   "panduan": {
-    "kalimat": "Sehelai daun, separuh tercelup di cangkir.",
+    "kalimat": "Seekor bangau beristirahat di sisi cangkir teh, dan lehernya menjadi gagang.",
     "alasan": [
-      {"judul": "Cangkir", "isi": "Bidang usaha langsung dikenali. Bentuknya lebar dan rendah supaya terasa tenang."},
-      {"judul": "Daun separuh tercelup", "isi": "Separuh atas berwarna; separuh bawah hanya ruang kosong di badan cangkir. Mata menyambungkan keduanya."},
-      {"judul": "Garis permukaan", "isi": "Celah di antara daun dan cangkir menjadi permukaan air."}
+      {
+        "judul": "Cangkir",
+        "isi": "Badan rendah yang melebar ke bibir mengenalkan cangkir teh dari siluetnya."
+      },
+      {
+        "judul": "Bangau menjadi gagang",
+        "isi": "Lehernya melengkung setebal gagang. Paruhnya rebah sejajar dengan bibir cangkir; matanya terpejam."
+      },
+      {
+        "judul": "Sambungan",
+        "isi": "Punggung bangau turun menjadi garis alas cangkir, jadi keduanya terbaca sebagai satu benda."
+      }
     ]
   }
 }

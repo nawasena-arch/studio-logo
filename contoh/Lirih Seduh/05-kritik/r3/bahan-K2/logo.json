@@ -1,0 +1,77 @@
+{
+  "nama": "Lirih Seduh Rumah Teh",
+  "baris": [
+    {
+      "teks": "Lirih Seduh",
+      "peran": "nama",
+      "font": "04-konsep/K2/font/AlegreyaSans-ExtraBold.ttf",
+      "spasi": 0
+    },
+    {
+      "teks": "RUMAH TEH",
+      "peran": "keterangan",
+      "font": "04-konsep/K2/font/AlegreyaSans-ExtraBold.ttf",
+      "tinggi": 0.73,
+      "spasi": "rata"
+    }
+  ],
+  "jarak_baris": 0.44,
+  "warna": {
+    "malam": {
+      "hex": "#1E3D36",
+      "nama": "Hijau malam",
+      "untuk": "Cangkir dan nama; latar gelap"
+    },
+    "tanah": {
+      "hex": "#A4532B",
+      "nama": "Tanah liat",
+      "untuk": "Burung dan RUMAH TEH di latar terang"
+    },
+    "seduhan": {
+      "hex": "#E6AE82",
+      "nama": "Seduhan muda",
+      "untuk": "Burung dan RUMAH TEH di latar gelap"
+    },
+    "putih": {
+      "hex": "#FFFFFF",
+      "nama": "Putih",
+      "untuk": "Latar terang; cangkir dan nama di latar gelap"
+    }
+  },
+  "varian": {
+    "terang": {
+      "latar": "putih",
+      "utama": "malam",
+      "aksen": "tanah",
+      "nama": "malam",
+      "keterangan": "tanah"
+    },
+    "gelap": {
+      "latar": "malam",
+      "utama": "putih",
+      "aksen": "seduhan",
+      "nama": "putih",
+      "keterangan": "seduhan"
+    }
+  },
+  "ikon": {
+    "latar": "gelap"
+  },
+  "panduan": {
+    "kalimat": "Seekor burung menunduk diam di bibir cangkir, dan tubuhnya menjadi gagang.",
+    "alasan": [
+      {
+        "judul": "Cangkir",
+        "isi": "Badan lebar dan polos mengenalkan rumah teh dari siluetnya."
+      },
+      {
+        "judul": "Burung menjadi gagang",
+        "isi": "Punggung dan ekornya melengkung seperti gagang. Paruhnya berhenti tepat di atas teh."
+      },
+      {
+        "judul": "Sambungan",
+        "isi": "Ekor menyatu dengan dinding cangkir, sedangkan paruhnya berhenti sedikit di atas bibirnya."
+      }
+    ]
+  }
+}

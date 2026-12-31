@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<title>Burung menjadi gagang cangkir, ukuran kecil</title>
+<path data-peran="utama" fill="#1E3D36" d="M22 112H138Q144 112 144 118V159.0C144 199.4 114.6 224 80.0 224S16 199.4 16 159.0V118Q16 112 22 112Z"/>
+<path data-peran="aksen" fill="#A4532B" d="M137 72L171 48C178 30 192 20 210 20C233 20 246 38 249 62C257 126 238 186 196 222C182 234 162 222 172 204C190 172 202 148 201 128C200 108 190 96 174 92C164 89 154 90 144 91C130 92 126 80 137 72Z"/>
+</svg>

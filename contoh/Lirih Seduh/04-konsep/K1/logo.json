@@ -1,0 +1,27 @@
+{
+  "nama": "Lirih Seduh Rumah Teh",
+  "baris": [
+    {"teks": "Lirih Seduh", "peran": "nama", "font": "04-konsep/K1/font/AlegreyaSans-ExtraBold.ttf", "spasi": 0},
+    {"teks": "RUMAH TEH", "peran": "keterangan", "font": "04-konsep/K1/font/AlegreyaSans-ExtraBold.ttf", "tinggi": 0.73, "spasi": "rata"}
+  ],
+  "jarak_baris": 0.44,
+  "warna": {
+    "malam": {"hex": "#1E3D36", "nama": "Hijau malam", "untuk": "Badan cangkir dan nama; latar gelap"},
+    "daun": {"hex": "#4C7B58", "nama": "Daun teduh", "untuk": "Daun, gagang, dan RUMAH TEH di latar terang"},
+    "pucuk": {"hex": "#A9CDA6", "nama": "Pucuk", "untuk": "Daun, gagang, dan RUMAH TEH di latar gelap"},
+    "putih": {"hex": "#FFFFFF", "nama": "Putih", "untuk": "Latar terang; badan cangkir dan nama di latar gelap"}
+  },
+  "varian": {
+    "terang": {"latar": "putih", "utama": "malam", "aksen": "daun", "nama": "malam", "keterangan": "daun"},
+    "gelap": {"latar": "malam", "utama": "putih", "aksen": "pucuk", "nama": "putih", "keterangan": "pucuk"}
+  },
+  "ikon": {"latar": "gelap"},
+  "panduan": {
+    "kalimat": "Sehelai daun rebah di mulut cangkir; tangkainya menjadi gagang.",
+    "alasan": [
+      {"judul": "Cangkir", "isi": "Badan rendah dan beralas datar, sehingga bidang usaha dikenali dari siluetnya dan kesannya tenang."},
+      {"judul": "Daun menjadi permukaan teh", "isi": "Sehelai daun utuh rebah menutup mulut cangkir. Bibir cangkir mengikuti lengkung daun itu."},
+      {"judul": "Tangkai menjadi gagang", "isi": "Tangkai daun melengkung turun dan menyatu dengan badan cangkir, jadi daun dan cangkir terbaca sebagai satu benda."}
+    ]
+  }
+}

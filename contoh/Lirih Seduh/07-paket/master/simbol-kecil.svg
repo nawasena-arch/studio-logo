@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-<title>Daun separuh tercelup, ukuran kecil</title>
-<path data-peran="utama" fill="#46291A" d="M16 122H72.78A131.7 131.7 0 0 0 75.01 192.8A131.7 131.7 0 0 0 172.86 122H240A112 112 0 0 1 164 228.06V248H92V228.06A112 112 0 0 1 16 122Z"/>
-<path data-peran="aksen" fill="#4B7A2B" d="M81.2 98A131.7 131.7 0 0 1 180.99 23.2A131.7 131.7 0 0 1 182.17 98Z"/>
+<title>Bangau menjadi gagang cangkir teh, ukuran kecil</title>
+<path data-peran="aksen" fill="#A4532B" d="M88 80C120 78 142 76 160 62C174 51 180 32 208 32C242 32 256 80 256 118C256.0 196.0 186.0 240.0 92.0 240.0L92.0 224.0L124.1 192.0L182 192C206 192 224 168 224 138C224 112 212 96 192 96H88C77.500 96 77.500 80 88 80ZM213 48Q208 48 208 53V59Q208 64 213 64H219Q224 64 224 59V53Q224 48 219 48Z"/>
+<path data-peran="utama" fill="#1E3D36" d="M8 144H136Q144 144 144 152C144 192.0 124.8 240 96.0 240H48.0C19.2 240 0 192.0 0 152Q0 144 8 144Z"/>
 </svg>

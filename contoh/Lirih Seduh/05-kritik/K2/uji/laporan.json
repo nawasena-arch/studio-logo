@@ -1,0 +1,69 @@
+{
+  "sidik": "afc96bb65691",
+  "kontras": [
+    {
+      "varian": "terang",
+      "peran": "utama",
+      "di_atas": "latar",
+      "rasio": 11.82,
+      "batas": 3,
+      "cukup": true
+    },
+    {
+      "varian": "terang",
+      "peran": "aksen",
+      "di_atas": "latar",
+      "rasio": 5.45,
+      "batas": 3,
+      "cukup": true
+    },
+    {
+      "varian": "terang",
+      "peran": "nama",
+      "di_atas": "latar",
+      "rasio": 11.82,
+      "batas": 4.5,
+      "cukup": true
+    },
+    {
+      "varian": "terang",
+      "peran": "keterangan",
+      "di_atas": "latar",
+      "rasio": 5.45,
+      "batas": 4.5,
+      "cukup": true
+    },
+    {
+      "varian": "gelap",
+      "peran": "utama",
+      "di_atas": "latar",
+      "rasio": 11.82,
+      "batas": 3,
+      "cukup": true
+    },
+    {
+      "varian": "gelap",
+      "peran": "aksen",
+      "di_atas": "latar",
+      "rasio": 6.05,
+      "batas": 3,
+      "cukup": true
+    },
+    {
+      "varian": "gelap",
+      "peran": "nama",
+      "di_atas": "latar",
+      "rasio": 11.82,
+      "batas": 4.5,
+      "cukup": true
+    },
+    {
+      "varian": "gelap",
+      "peran": "keterangan",
+      "di_atas": "latar",
+      "rasio": 6.05,
+      "batas": 4.5,
+      "cukup": true
+    }
+  ]
+}

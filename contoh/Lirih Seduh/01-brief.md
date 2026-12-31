@@ -19,9 +19,9 @@ Tanda **[F]** = dikatakan klien. **[A]** = asumsi perancang. Kliennya rekaan.
 | 3 | Cermat | mewah |
 
 ## Satu ide yang dibawa logo
-Sehelai daun, separuh tercelup di cangkir.
+Suasana lirih di sekitar secangkir teh. [A]
 
 ## Kriteria sukses
-- Terbaca sebagai cangkir berisi daun pada 32 px.
+- Wadah teh dan ide utamanya terbaca pada 32 px. [A]
 - Utuh dalam satu warna untuk cap di kemasan.
 - Tidak terbaca sebagai api, lampu, atau lilin.
